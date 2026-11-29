@@ -32,6 +32,7 @@ public class NoMessageIdException extends RuntimeCamelException {
 
     public NoMessageIdException(Exchange exchange, Expression expression) {
         super("No message ID could be found using expression: " + expression + " on message exchange: " + exchange);
+        System.out.println("wtf");
         this.exchange = exchange;
         this.expression = expression;
     }
