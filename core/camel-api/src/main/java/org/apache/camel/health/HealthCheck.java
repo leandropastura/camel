@@ -40,6 +40,7 @@ public interface HealthCheck extends HasGroup, HasId, Ordered {
      * Return meta data associated with this {@link HealthCheck}.
      */
     default Map<String, Object> getMetaData() {
+        System.out.println("testee");
         return Collections.emptyMap();
     }
 
