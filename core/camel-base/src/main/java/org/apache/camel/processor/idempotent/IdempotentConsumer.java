@@ -116,6 +116,12 @@ public class IdempotentConsumer extends AsyncProcessorSupport implements CamelCo
                 // check if we already have the key
                 newKey = !idempotentRepository.contains(exchange, messageId);
             }
+            if("teste".equals(messageId)) {
+                System.out.println("teste1");
+            }
+            if(!"teste".equals(messageId)) {
+                System.out.println("teste2");
+            }
 
             if (!newKey) {
                 // mark the exchange as duplicate
